@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zexa — Premium artisanal coffee house. Discover handcrafted beverages and refined atmosphere.">
+    <title>Zexa | Premium Coffee House</title>
+
+    <!-- Fonts: Bodoni Moda (Luxury Serif) + Jost (Geometric Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Jost:wght@300;400;500;600;700&family=Alex+Brush&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link class="styles" rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+    <!-- Glassmorphism Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Zexa<span class="logo-dot">.</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#story">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="#reserve" class="btn btn-nav-cta">Reserve a Table</a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-menu-links">
+            <a href="#story">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#testimonials">Reviews</a>
+            <a href="#contact">Contact</a>
+            <a href="#reserve" class="btn btn-primary" style="margin-top: 1rem;">Reserve a Table</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- ============ HERO ============ -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-img"></div>
+            <div class="container hero-content">
+                <span class="hero-badge reveal-up">✦ Premium Coffee House</span>
+                <h1 class="hero-heading reveal-up">The Art of<br><em>Exceptional</em> Coffee</h1>
+                <p class="hero-sub reveal-up">Experience single-origin coffee, fresh artisan pastries, and a relaxing space designed for your daily ritual.</p>
+                <div class="hero-cta reveal-up">
+                    <a href="#menu" class="btn btn-primary btn-lg">Explore Our Menu</a>
+                    <a href="#reserve" class="btn btn-ghost btn-lg">Book a Table</a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ============ MARQUEE ============ -->
+        <div class="marquee-section">
+            <div class="marquee-track">
+                <span>Single Origin</span>
+                <span class="marquee-dot">◆</span>
+                <span>Cold Brew</span>
+                <span class="marquee-dot">◆</span>
+                <span>Pour Over</span>
+                <span class="marquee-dot">◆</span>
+                <span>Espresso</span>
+                <span class="marquee-dot">◆</span>
+                <span>Artisan Pastries</span>
+                <span class="marquee-dot">◆</span>
+                <span>Single Origin</span>
+                <span class="marquee-dot">◆</span>
+                <span>Cold Brew</span>
+                <span class="marquee-dot">◆</span>
+                <span>Pour Over</span>
+                <span class="marquee-dot">◆</span>
+                <span>Espresso</span>
+                <span class="marquee-dot">◆</span>
+                <span>Artisan Pastries</span>
+                <span class="marquee-dot">◆</span>
+            </div>
+        </div>
+
+        <!-- ============ OUR STORY ============ -->
+        <section class="story section" id="story">
+            <div class="container story-grid">
+                <div class="story-left reveal-up">
+                    <span class="eyebrow">Our Philosophy</span>
+                    <h2>Crafted with <em>Passion</em>, Served with Soul</h2>
+                    <p>At Zexa, we believe every cup should tell a story. We source the finest single-origin beans from sustainable farms across Ethiopia, Colombia, and Guatemala — then roast them in small batches to unlock their true character.</p>
+                    <p>Our space is designed to be your daily escape — a modern sanctuary where the aroma of freshly ground coffee meets the calm of minimalist design.</p>
+                    <div class="story-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="12">0</span>
+                            <span class="stat-label">Countries Sourced</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="40">0</span>
+                            <span class="stat-label">Bean Varieties</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="8">0</span>
+                            <span class="stat-label">Years of Craft</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-right reveal-right">
+                    <div class="story-img-stack">
+                        <div class="story-img story-img-main"></div>
+                        <div class="story-img story-img-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ MENU ============ -->
+        <section class="menu section section-dark" id="menu">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="eyebrow eyebrow-light">The Collection</span>
+                    <h2>Our Signature Menu</h2>
+                    <p class="section-subtitle">Each beverage is a masterpiece — handcrafted by our expert baristas using only the finest ingredients.</p>
+                </div>
+
+                <div class="menu-categories reveal-up">
+                    <button class="menu-cat active" data-cat="all">All</button>
+                    <button class="menu-cat" data-cat="coffee">Coffee</button>
+                    <button class="menu-cat" data-cat="tea">Tea & More</button>
+                    <button class="menu-cat" data-cat="food">Pastry</button>
+                </div>
+
+                <div class="menu-grid">
+                    <div class="menu-card reveal-up" data-category="coffee">
+                        <div class="menu-card-top">
+                            <h3>Ethiopian Yirgacheffe</h3>
+                            <span class="menu-price">$12</span>
+                        </div>
+                        <p>Bright floral notes of jasmine & bergamot with a clean, honey-like finish.</p>
+                        <span class="menu-tag">Pour Over</span>
+                    </div>
+                    <div class="menu-card reveal-up" data-category="coffee" style="transition-delay:80ms">
+                        <div class="menu-card-top">
+                            <h3>Vanilla Bean Latte</h3>
+                            <span class="menu-price">$8</span>
+                        </div>
+                        <p>House-made Madagascar vanilla syrup with our signature espresso blend.</p>
+                        <span class="menu-tag">Espresso</span>
+                    </div>
+                    <div class="menu-card reveal-up" data-category="coffee" style="transition-delay:160ms">
+                        <div class="menu-card-top">
+                            <h3>Cold Brew Tonic</h3>
+                            <span class="menu-price">$10</span>
+                        </div>
+                        <p>24-hour steeped cold brew with premium tonic water and citrus zest.</p>
+                        <span class="menu-tag">Cold Brew</span>
+                    </div>
+                    <div class="menu-card reveal-up" data-category="tea" style="transition-delay:80ms">
+                        <div class="menu-card-top">
+                            <h3>Ceremonial Matcha</h3>
+                            <span class="menu-price">$9</span>
+                        </div>
+                        <p>First-harvest Japanese matcha whisked with oat milk and raw honey.</p>
+                        <span class="menu-tag">Tea</span>
+                    </div>
+                    <div class="menu-card reveal-up" data-category="food" style="transition-delay:80ms">
+                        <div class="menu-card-top">
+                            <h3>Pistachio Croissant</h3>
+                            <span class="menu-price">$7</span>
+                        </div>
+                        <p>Flaky, butter-laminated pastry with rich Sicilian pistachio cream.</p>
+                        <span class="menu-tag">Pastry</span>
+                    </div>
+                    <div class="menu-card reveal-up" data-category="food" style="transition-delay:160ms">
+                        <div class="menu-card-top">
+                            <h3>Dark Chocolate Torte</h3>
+                            <span class="menu-price">$9</span>
+                        </div>
+                        <p>Flourless Venezuelan chocolate torte with raspberry coulis.</p>
+                        <span class="menu-tag">Dessert</span>
+                    </div>
+                </div>
+                <div class="text-center reveal-up" style="margin-top: 3rem;">
+                    <a href="#" class="btn btn-outline-light btn-lg">View Full Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ GALLERY ============ -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="eyebrow">The Space</span>
+                    <h2>Step Inside <em>Zexa</em></h2>
+                </div>
+                <div class="gallery-mosaic">
+                    <div class="gal-item gal-tall reveal-up"><div class="gal-img" style="background-image:url('zexa_hero_1781772724512.png')"></div><div class="gal-overlay"><span>The Main Hall</span></div></div>
+                    <div class="gal-item reveal-up" style="transition-delay:100ms"><div class="gal-img" style="background-image:url('zexa_barista_1781772735207.png')"></div><div class="gal-overlay"><span>Latte Art</span></div></div>
+                    <div class="gal-item reveal-up" style="transition-delay:200ms"><div class="gal-img" style="background-image:url('zexa_ambiance_1781772747890.png')"></div><div class="gal-overlay"><span>The Corner</span></div></div>
+                    <div class="gal-item gal-wide reveal-up" style="transition-delay:100ms"><div class="gal-img" style="background-image:url('gallery_atmosphere_1781771950330.png')"></div><div class="gal-overlay"><span>Community Vibes</span></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TESTIMONIALS ============ -->
+        <section class="testimonials section section-dark" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="eyebrow eyebrow-light">Guest Experiences</span>
+                    <h2>Words from Our Community</h2>
+                </div>
+                <div class="testimonial-track">
+                    <div class="test-card reveal-up">
+                        <div class="test-stars">★★★★★</div>
+                        <p class="test-quote">"The Yirgacheffe pour-over here is transcendent. Zexa has redefined what a neighborhood coffee house can be — this is a destination."</p>
+                        <div class="test-author">
+                            <div class="test-avatar">ER</div>
+                            <div>
+                                <strong>Eleanor Rossi</strong>
+                                <span>Food Critic, The NY Post</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="test-card reveal-up" style="transition-delay:120ms">
+                        <div class="test-stars">★★★★★</div>
+                        <p class="test-quote">"The atmosphere is unmatched. Every detail — from the lighting to the playlist — feels intentional. My absolute favorite workspace."</p>
+                        <div class="test-author">
+                            <div class="test-avatar">JT</div>
+                            <div>
+                                <strong>James Torres</strong>
+                                <span>Architect, Studio A</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="test-card reveal-up" style="transition-delay:240ms">
+                        <div class="test-stars">★★★★★</div>
+                        <p class="test-quote">"Their pistachio croissant is genuinely the best I've had outside of Paris. Combined with a perfect latte — heaven."</p>
+                        <div class="test-author">
+                            <div class="test-avatar">SK</div>
+                            <div>
+                                <strong>Sophie Kim</strong>
+                                <span>Pastry Chef</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ RESERVATION CTA ============ -->
+        <section class="reserve-cta section" id="reserve">
+            <div class="container text-center">
+                <div class="reserve-content reveal-up">
+                    <span class="eyebrow">Experience Zexa</span>
+                    <h2>Ready for an <em>Extraordinary</em> Cup?</h2>
+                    <p>Book your table and let us craft the perfect experience for you. Walk-ins welcome, but reservations guarantee your spot.</p>
+                    <div class="reserve-actions">
+                        <a href="#" class="btn btn-primary btn-xl">Reserve Now</a>
+                        <a href="#contact" class="btn btn-ghost btn-xl">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT / FOOTER ============ -->
+        <section class="contact section section-dark" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-info reveal-up">
+                    <h2>Find <em>Zexa</em></h2>
+                    <div class="contact-block">
+                        <h3>Address</h3>
+                        <p>124 Elegance Avenue<br>Design District, NY 10012</p>
+                    </div>
+                    <div class="contact-block">
+                        <h3>Hours</h3>
+                        <p>Mon – Fri: 7:00am – 8:00pm<br>Sat – Sun: 8:00am – 9:00pm</p>
+                    </div>
+                    <div class="contact-block">
+                        <h3>Contact</h3>
+                        <p>hello@zexacafe.com<br>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="newsletter reveal-left">
+                    <div class="newsletter-card-glass">
+                        <h3>Join the Zexa Circle</h3>
+                        <p>Exclusive drops, seasonal roasts, and private tasting invites — delivered weekly.</p>
+                        <form class="nl-form" id="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo">Zexa<span class="logo-dot">.</span></span>
+                <p>Premium Coffee House — Elevating your daily ritual since 2018.</p>
+            </div>
+            <div class="footer-links-grid">
+                <div>
+                    <h4>Explore</h4>
+                    <a href="#story">Our Story</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#gallery">Gallery</a>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Pinterest</a>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Zexa Coffee House. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
